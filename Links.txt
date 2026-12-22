@@ -1,0 +1,7 @@
+From Malwarebazaar platfrom
+this is the sample's hash: 
+ed91e797ca9c4e4eebab32a142579df03627aeec35539daf43bbc17f7943ae89
+
+-capa's link:
+https://github.com/mandiant/capa/releases
+capa-v10.0.0-windows.zip
